@@ -1,2 +1,2 @@
-articles_scanned=25
-new_leads=6
+articles_scanned=20
+new_leads=2
